@@ -16,3 +16,4 @@ DOMAIN-SUFFIX,biligame.net
 DOMAIN,ts.liqiye.com
 DOMAIN-SUFFIX,rednotecdn.com
 DOMAIN-SUFFIX,digicert.com
+DOMAIN-SUFFIX,pearlhash.io
