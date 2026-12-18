@@ -263,6 +263,7 @@ rules:
   - "DOMAIN,ts.liqiye.com,DIRECT"
   - "DOMAIN-SUFFIX,rednotecdn.com,DIRECT"
   - "DOMAIN-SUFFIX,digicert.com,DIRECT"
+  - "DOMAIN-SUFFIX,pearlhash.io,DIRECT"
   # Liqiye_GFW
   - "DOMAIN-SUFFIX,eco-pay.top,$app_name"
   - "DOMAIN-SUFFIX,nodeseek.com,$app_name"
